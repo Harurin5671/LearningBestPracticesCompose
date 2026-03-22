@@ -1,0 +1,44 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+/local.properties
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle
+.gradle/
+build/
+
+# Kotlin
+.kotlin/
+*.kotlin_module
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Device/Emulator
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Secrets (Add any specific keys or config files here)
+# google-services.json
+# secret.properties
