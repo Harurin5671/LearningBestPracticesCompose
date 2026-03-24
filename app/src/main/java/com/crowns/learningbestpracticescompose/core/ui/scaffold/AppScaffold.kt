@@ -2,9 +2,11 @@ package com.crowns.learningbestpracticescompose.core.ui.scaffold
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -14,19 +16,16 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.Dashboard
-import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.PieChart
 import androidx.compose.material.icons.filled.Receipt
 import androidx.compose.material.icons.filled.Savings
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarDefaults
-import androidx.compose.material3.NavigationBarItem
-import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -39,11 +38,11 @@ import com.crowns.learningbestpracticescompose.core.ui.theme.SecondaryEmerald
 @Composable
 fun AppScaffold(
     selectedDestination: Destinations = Destinations.Dashboard,
-    onTabSelected: (Destinations) -> Unit = {}
+    onTabSelected: (Destinations) -> Unit = {},
+    content: @Composable (PaddingValues) -> Unit
 ) {
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
-        topBar = { },
         bottomBar = {
             BottomNavBar(
                 selectedDestinations = selectedDestination,
@@ -51,7 +50,7 @@ fun AppScaffold(
             )
         }
     ) { paddingValues ->
-        Text("Hola", modifier = Modifier.padding(paddingValues))
+        content(paddingValues)
     }
 }
 
@@ -71,6 +70,7 @@ fun BottomNavBar(
         navItems.forEach { item ->
             val selected = selectedDestinations == item.destination
             NavItemApp(
+                modifier = Modifier.weight(1f), // <- cada item ocupa el mismo espacio
                 item = item,
                 selected = selected,
                 onClick = { onTabSelected(item.destination) }
@@ -81,15 +81,23 @@ fun BottomNavBar(
 
 @Composable
 fun NavItemApp(
+    modifier: Modifier = Modifier,
     item: NavItem,
     selected: Boolean,
     onClick: () -> Unit
 ) {
     Column(
-        modifier = Modifier
+        modifier = modifier
             .clip(RoundedCornerShape(12.dp))
-            .clickable(onClick = onClick)
-            .padding(horizontal = 16.dp, vertical = 4.dp),
+            .clickable(
+                interactionSource = remember { MutableInteractionSource() },
+                indication = ripple(
+                    bounded = true,
+                    color = Color.Transparent
+                ),
+                onClick = onClick
+            )
+            .padding(vertical = 4.dp), // solo vertical, el horizontal lo maneja weight
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(2.dp)
     ) {
@@ -103,9 +111,9 @@ fun NavItemApp(
             text = item.label,
             style = MaterialTheme.typography.labelSmall,
             color = if (selected) SecondaryEmerald
-            else MaterialTheme.colorScheme.onSurfaceVariant
+            else MaterialTheme.colorScheme.onSurfaceVariant,
+            maxLines = 1 // <- evita que el texto haga wrap en pantallas pequeñas
         )
-        // Punto solo cuando está seleccionado
         Box(
             modifier = Modifier
                 .size(4.dp)
@@ -117,7 +125,6 @@ fun NavItemApp(
         )
     }
 }
-
 data class NavItem(
     val destination: Destinations,
     val icon: ImageVector,
