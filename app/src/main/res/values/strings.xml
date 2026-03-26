@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">LearningBestPracticesCompose</string>
+    <string name="app_name">Fina</string>
+    <string name="dashboard_loading_data">Loading your finances</string>
+    <string name="dashboard_greeting_morning">Good morning, %s</string>
+    <string name="dashboard_greeting_afternoon">Good afternoon, %s</string>
+    <string name="dashboard_greeting_night">Good night, %s</string>
+    <string name="dashboard_quick_actions_title">QUICK ACTIONS</string>
+    <string name="dashboard_action_add_income">Add Income</string>
+    <string name="dashboard_action_add_expense">Add Expense</string>
+    <string name="dashboard_action_view_budget">View Budget</string>
 </resources>

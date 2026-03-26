@@ -8,21 +8,28 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AccountBalanceWallet
 import androidx.compose.material.icons.filled.BarChart
 import androidx.compose.material.icons.filled.Dashboard
+import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.PieChart
 import androidx.compose.material.icons.filled.Receipt
 import androidx.compose.material.icons.filled.Savings
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -31,8 +38,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.navigation.Destinations
+import com.crowns.learningbestpracticescompose.core.ui.theme.PrimaryLight
 import com.crowns.learningbestpracticescompose.core.ui.theme.SecondaryEmerald
 
 @Composable
@@ -43,6 +53,7 @@ fun AppScaffold(
 ) {
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
+        topBar = { AppTopBar() },
         bottomBar = {
             BottomNavBar(
                 selectedDestinations = selectedDestination,
@@ -50,8 +61,42 @@ fun AppScaffold(
             )
         }
     ) { paddingValues ->
-        content(paddingValues)
+        Box(
+            modifier = Modifier
+                .padding(horizontal = 24.dp, vertical = 16.dp)
+        ) {
+            content(paddingValues)
+        }
     }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun AppTopBar() {
+    TopAppBar(
+        title = {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Default.AccountBalanceWallet,
+                    contentDescription = null,
+                    tint = PrimaryLight
+                )
+                Text(text = stringResource(R.string.app_name), color = PrimaryLight)
+            }
+        },
+        actions = {
+            IconButton(onClick = {}) {
+                Icon(
+                    imageVector = Icons.Default.Notifications,
+                    contentDescription = "Notificaciones",
+                    tint = PrimaryLight
+                )
+            }
+        }
+    )
 }
 
 @Composable
@@ -70,7 +115,7 @@ fun BottomNavBar(
         navItems.forEach { item ->
             val selected = selectedDestinations == item.destination
             NavItemApp(
-                modifier = Modifier.weight(1f), // <- cada item ocupa el mismo espacio
+                modifier = Modifier.weight(1f),
                 item = item,
                 selected = selected,
                 onClick = { onTabSelected(item.destination) }
@@ -125,6 +170,7 @@ fun NavItemApp(
         )
     }
 }
+
 data class NavItem(
     val destination: Destinations,
     val icon: ImageVector,

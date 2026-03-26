@@ -27,9 +27,9 @@ class DashboardViewModel @Inject constructor(
         viewModelScope.launch {
             try {
                 logger.d("Cargando datos del Dashboard...")
-                val greeting = getGreetingUseCase()
+                val greetingType = getGreetingUseCase()
                 _uiState.value = DashboardUiState.Success(
-                    greeting = greeting,
+                    greetingType = greetingType,
                     balance = "$12,450.00"
                 )
             } catch (e: Exception) {

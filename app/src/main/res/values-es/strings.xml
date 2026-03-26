@@ -1,3 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Fina</string>
+    <string name="dashboard_loading_data">Cargando tus finanzas</string>
+    <string name="dashboard_greeting_morning">Good morning, %s</string>
+    <string name="dashboard_greeting_afternoon">Buenas tardes, %s</string>
+    <string name="dashboard_greeting_night">Buenas noches, %s</string>
+    <string name="dashboard_quick_actions_title">ACCIONES RÁPIDAS</string>
+    <string name="dashboard_action_add_income">Añadir Ingresos</string>
+    <string name="dashboard_action_add_expense">Añadir Gasto</string>
+    <string name="dashboard_action_view_budget">Ver Presupuesto</string>
 </resources>
