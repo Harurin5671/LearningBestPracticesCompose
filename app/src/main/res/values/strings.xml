@@ -8,4 +8,12 @@
     <string name="dashboard_action_add_income">Add Income</string>
     <string name="dashboard_action_add_expense">Add Expense</string>
     <string name="dashboard_action_view_budget">View Budget</string>
+    <string name="dashboard_health_score_title">Health Score</string>
+    <string name="dashboard_health_score_label_excellent">Excellent</string>
+    <string name="dashboard_health_score_description">You\'re in the top 5% of savers \nthis\nmonth. Keep it up!</string>
+    <string name="dashboard_health_score_button_insights">View insights</string>
+    <string name="dashboard_health_score_points">Points</string>
+    <string name="dashboard_monthly_ledger_title">Monthly Ledger</string>
+    <string name="dashboard_monthly_ledger_total_balance">Total Balance</string>
+    <string name="dashboard_monthly_ledger_vs_last_month">+%1$s%% vs last month</string>
 </resources>

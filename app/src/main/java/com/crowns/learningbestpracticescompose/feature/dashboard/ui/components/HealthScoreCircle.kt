@@ -19,9 +19,11 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.ui.theme.SurfaceContainer
 
 @Composable
@@ -78,18 +80,19 @@ fun HealthScoreCircle (
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            Text(
+            AppText(
                 text = score.toString(),
                 fontSize = 48.sp,
                 fontWeight = FontWeight.Black,
                 color = MaterialTheme.colorScheme.onSurface
             )
-            Text(
-                text = "POINTS",
+            AppText(
+                text = stringResource(R.string.dashboard_health_score_points),
+                allCaps = true,
+                letterSpacing = 2.sp,
                 fontSize = 12.sp,
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                letterSpacing = 2.sp  // tracking-widest
             )
         }
     }

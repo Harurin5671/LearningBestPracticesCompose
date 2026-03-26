@@ -9,4 +9,12 @@
     <string name="dashboard_action_add_income">Añadir Ingresos</string>
     <string name="dashboard_action_add_expense">Añadir Gasto</string>
     <string name="dashboard_action_view_budget">Ver Presupuesto</string>
+    <string name="dashboard_health_score_title">Puntuación de salud</string>
+    <string name="dashboard_health_score_label_excellent">Excelente</string>
+    <string name="dashboard_health_score_description">Estás en el top 5% de ahorradores\\neste mes. ¡Sigue así!</string>
+    <string name="dashboard_health_score_button_insights">Ver análisis</string>
+    <string name="dashboard_health_score_points">Puntos</string>
+    <string name="dashboard_monthly_ledger_title">Libro Mensual</string>
+    <string name="dashboard_monthly_ledger_total_balance">Balance Total</string>
+    <string name="dashboard_monthly_ledger_vs_last_month">+%1$s%% vs el mes pasado</string>
 </resources>

@@ -14,6 +14,7 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -43,26 +44,26 @@ fun HealthScoreCard() {
                 .padding(32.dp)
         ) {
             AppText(
-                text = "HEALTH SCORE",
+                textResId = R.string.dashboard_health_score_title,
+                allCaps = true,
                 color = TextMetadata,
                 fontWeight = FontWeight.Bold
             )
             Spacer(Modifier.height(16.dp))
             AppText(
-                text = "Excellent",
+                textResId = R.string.dashboard_health_score_label_excellent,
                 fontWeight = FontWeight.Bold,
                 fontSize = 36.sp
             )
             Spacer(Modifier.height(4.dp))
             AppText(
-                text = "You're in the top 5% of savers \nthis\n" +
-                        "month. Keep it up!",
+                textResId = R.string.dashboard_health_score_description,
                 color = TextMetadata,
                 textAlign = TextAlign.Center
             )
             Spacer(Modifier.height(8.dp))
             DashboardGradientButton(
-                text = "View insights",
+                textRestId = R.string.dashboard_health_score_button_insights,
                 colorText = Color(0xFF3F008E),
                 onClick = {}
             )

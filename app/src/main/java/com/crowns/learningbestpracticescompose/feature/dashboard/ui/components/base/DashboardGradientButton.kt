@@ -24,11 +24,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.crowns.learningbestpracticescompose.core.ui.theme.PrimaryLight
 import com.crowns.learningbestpracticescompose.core.ui.theme.PrimaryMain
+import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.AppText
 
 @Composable
 fun DashboardGradientButton(
     modifier: Modifier = Modifier,
-    text: String,
+    textRestId: Int,
     colorText: Color = Color.Unspecified,
     onClick: () -> Unit,
 ) {
@@ -57,8 +58,8 @@ fun DashboardGradientButton(
             .padding(horizontal = 24.dp),
         contentAlignment = Alignment.Center
     ) {
-        Text(
-            text = text,
+        AppText(
+            textRestId,
             color = colorText,
             fontWeight = FontWeight.Bold,
             fontSize = 14.sp

@@ -16,11 +16,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.ui.theme.TextMetadata
+import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.actions.ActionButton
 import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.base.DashboardCard
-import com.crowns.learningbestpracticescompose.feature.dashboard.ui.states.ActionButton
 
 data class QuickAction(
-    @StringRes val titleRes: Int,
+    @param:StringRes val titleRes: Int,
     val icon: ImageVector,
     val iconTint: Color,
     val onClick: () -> Unit
@@ -37,7 +37,7 @@ fun QuickActions(
     ) {
         Column(modifier = Modifier.padding(24.dp)) {
             AppText(
-                textResId = R.string.dashboard_quick_actions_title, // "QUICK ACTIONS"
+                textResId = R.string.dashboard_quick_actions_title,
                 fontWeight = FontWeight.Bold,
                 color = TextMetadata
             )
