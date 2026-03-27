@@ -1,4 +1,4 @@
-package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components
+package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.health
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -14,13 +14,13 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.ui.theme.TextMetadata
+import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.base.DashboardCard
 import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.base.DashboardGradientButton
 

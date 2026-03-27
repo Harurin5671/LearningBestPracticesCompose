@@ -1,4 +1,4 @@
-package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components
+package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.greeting
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -12,6 +12,7 @@ import androidx.compose.ui.unit.sp
 import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.ui.theme.TextMetadata
 import com.crowns.learningbestpracticescompose.feature.dashboard.ui.GreetingType
+import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 
 @Composable
 fun GreetingHeader(

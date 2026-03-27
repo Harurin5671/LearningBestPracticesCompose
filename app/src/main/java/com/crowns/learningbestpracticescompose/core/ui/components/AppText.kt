@@ -1,4 +1,4 @@
-package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components
+package com.crowns.learningbestpracticescompose.core.ui.components
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text

@@ -1,4 +1,4 @@
-package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components
+package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.health
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -9,7 +9,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -25,6 +24,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.ui.theme.SurfaceContainer
+import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 
 @Composable
 fun HealthScoreCircle (

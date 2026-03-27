@@ -17,4 +17,19 @@
     <string name="dashboard_monthly_ledger_title">Libro Mensual</string>
     <string name="dashboard_monthly_ledger_total_balance">Balance Total</string>
     <string name="dashboard_monthly_ledger_vs_last_month">+%1$s%% vs el mes pasado</string>
+    <string name="dashboard_monthly_ledger_income">Ingresos</string>
+    <string name="dashboard_monthly_ledger_expenses">Gastos</string>
+    <string name="transaction_category_shopping">Compras</string>
+    <string name="transaction_category_income">Ingresos</string>
+    <string name="transaction_category_dining">Restaurantes</string>
+    <string name="transaction_category_transport">Transporte</string>
+    <string name="transaction_category_entertainment">Entretenimiento</string>
+    <string name="transaction_category_home">Hogar</string>
+    <string name="transaction_category_health">Salud</string>
+    <string name="transaction_category_education">Educación</string>
+    <string name="transaction_category_travel">Viajes</string>
+    <string name="transaction_category_utilities">Servicios</string>
+    <string name="transaction_category_other">Otros</string>
+    <string name="dashboard_transactions_title">Transacciones Recientes</string>
+    <string name="dashboard_transactions_view_all">Ver Todo</string>
 </resources>

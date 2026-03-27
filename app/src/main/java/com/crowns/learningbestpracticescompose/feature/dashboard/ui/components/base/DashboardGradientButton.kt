@@ -9,7 +9,6 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -24,7 +23,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.crowns.learningbestpracticescompose.core.ui.theme.PrimaryLight
 import com.crowns.learningbestpracticescompose.core.ui.theme.PrimaryMain
-import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.AppText
+import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 
 @Composable
 fun DashboardGradientButton(

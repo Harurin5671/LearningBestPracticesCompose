@@ -1,4 +1,4 @@
-package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components
+package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.actions
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Arrangement
@@ -16,7 +16,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.ui.theme.TextMetadata
-import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.actions.ActionButton
+import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.base.DashboardCard
 
 data class QuickAction(
