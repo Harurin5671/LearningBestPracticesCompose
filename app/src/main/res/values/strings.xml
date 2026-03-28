@@ -31,4 +31,11 @@
     <string name="transaction_category_other">Other</string>
     <string name="dashboard_transactions_title">Recent Transactions</string>
     <string name="dashboard_transactions_view_all">View All</string>
+    <string name="dashboard_greeting_welcome_back">Welcome Back,</string>
+    <string name="transaction_filter_all">All</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_ledger">Ledger</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_trends">Trends</string>
 </resources>

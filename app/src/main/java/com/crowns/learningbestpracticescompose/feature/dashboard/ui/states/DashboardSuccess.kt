@@ -56,7 +56,7 @@ fun DashboardSuccessState(
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
     ) {
-        GreetingHeader(state.greetingType)
+        GreetingHeader(state.greetingType, userName = "Haru")
         HealthScoreCard()
         Spacer(Modifier.height(56.dp))
         QuickActions(actions = actions)

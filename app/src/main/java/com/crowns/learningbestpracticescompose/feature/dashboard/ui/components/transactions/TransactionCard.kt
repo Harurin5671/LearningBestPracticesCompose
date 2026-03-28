@@ -16,7 +16,7 @@ import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 import com.crowns.learningbestpracticescompose.core.ui.theme.TextMetadata
 import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.base.CircleIconBox
 import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.base.DashboardCard
-import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.transactions.model.TransactionItem
+import com.crowns.learningbestpracticescompose.feature.transaction.domain.model.TransactionItem
 
 @Composable
 fun TransactionCard(

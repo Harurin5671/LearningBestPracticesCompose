@@ -16,7 +16,8 @@ import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 
 @Composable
 fun GreetingHeader(
-    greetingType: GreetingType
+    greetingType: GreetingType,
+    userName: String
 ) {
     val greetingRes: Int = when (greetingType) {
         GreetingType.MORNING -> R.string.dashboard_greeting_morning
@@ -29,9 +30,9 @@ fun GreetingHeader(
         modifier = Modifier
             .padding(bottom = 32.dp)
     ) {
-        AppText(text = "WELCOME BACK,", color = TextMetadata)
+        AppText(text = stringResource(R.string.dashboard_greeting_welcome_back), color = TextMetadata, allCaps = true)
         AppText(
-            text = stringResource(id = greetingRes, "Harurin"),
+            text = stringResource(id = greetingRes, userName),
             fontWeight = FontWeight.Bold,
             fontSize = 30.sp
         )

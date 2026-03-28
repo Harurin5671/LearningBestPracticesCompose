@@ -1,4 +1,4 @@
-package com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.transactions.model
+package com.crowns.learningbestpracticescompose.feature.transaction.domain.model
 
 import androidx.compose.ui.graphics.Color
 

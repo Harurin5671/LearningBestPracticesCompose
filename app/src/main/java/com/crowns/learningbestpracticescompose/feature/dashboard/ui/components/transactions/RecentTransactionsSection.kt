@@ -16,9 +16,9 @@ import androidx.compose.ui.unit.sp
 import com.crowns.learningbestpracticescompose.R
 import com.crowns.learningbestpracticescompose.core.ui.components.AppText
 import com.crowns.learningbestpracticescompose.core.ui.theme.PrimaryLight
-import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.transactions.model.TransactionCategory
-import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.transactions.model.TransactionItem
-import com.crowns.learningbestpracticescompose.feature.dashboard.ui.components.transactions.model.TransactionType
+import com.crowns.learningbestpracticescompose.feature.transaction.domain.model.TransactionCategory
+import com.crowns.learningbestpracticescompose.feature.transaction.domain.model.TransactionItem
+import com.crowns.learningbestpracticescompose.feature.transaction.domain.model.TransactionType
 
 @Composable
 fun RecentTransactionsSection() {
@@ -70,8 +70,17 @@ fun RecentTransactionsSection() {
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.SpaceBetween
     ) {
-        AppText(text = stringResource(R.string.dashboard_transactions_title), fontSize = 20.sp, fontWeight = FontWeight.Bold)
-        AppText(text = stringResource(R.string.dashboard_transactions_view_all), fontSize = 14.sp, fontWeight = FontWeight.Bold, color = PrimaryLight)
+        AppText(
+            text = stringResource(R.string.dashboard_transactions_title),
+            fontSize = 20.sp,
+            fontWeight = FontWeight.Bold
+        )
+        AppText(
+            text = stringResource(R.string.dashboard_transactions_view_all),
+            fontSize = 14.sp,
+            fontWeight = FontWeight.Bold,
+            color = PrimaryLight
+        )
     }
     Spacer(Modifier.height(24.dp))
     Column(

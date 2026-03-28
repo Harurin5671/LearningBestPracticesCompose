@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Fina</string>
     <string name="dashboard_loading_data">Cargando tus finanzas</string>
-    <string name="dashboard_greeting_morning">Good morning, %s</string>
+    <string name="dashboard_greeting_morning">Buenos días, %s</string>
     <string name="dashboard_greeting_afternoon">Buenas tardes, %s</string>
     <string name="dashboard_greeting_night">Buenas noches, %s</string>
     <string name="dashboard_quick_actions_title">ACCIONES RÁPIDAS</string>
@@ -32,4 +32,11 @@
     <string name="transaction_category_other">Otros</string>
     <string name="dashboard_transactions_title">Transacciones Recientes</string>
     <string name="dashboard_transactions_view_all">Ver Todo</string>
+    <string name="dashboard_greeting_welcome_back">Bienvenido de Vuelta,</string>
+    <string name="transaction_filter_all">Todos</string>
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_ledger">Registro</string>
+    <string name="nav_budget">Presupuesto</string>
+    <string name="nav_vault">Ahorros</string>
+    <string name="nav_trends">Tendencias</string>
 </resources>
